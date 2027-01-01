@@ -5,7 +5,7 @@ required_providers {
   }
   random = {
     source  = "hashicorp/random"
-    version = "~> 0.13.1"
+    version = "~> 3.8.1"
   }
 }
 
