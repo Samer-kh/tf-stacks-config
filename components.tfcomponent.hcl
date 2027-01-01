@@ -3,6 +3,10 @@ required_providers {
     source  = "hashicorp/time"
     version = "~> 0.13.1"
   }
+  random = {
+    source  = "hashicorp/random"
+    version = "~> 0.13.1"
+  }
 }
 
 provider "time" "this" {}
